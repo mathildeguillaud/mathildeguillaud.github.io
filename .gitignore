@@ -1,0 +1,5 @@
+.DS_Store
+__pycache__/
+*.pyc
+make_placeholder_cvs.py
+dist/assets/CNU29_GUILLAUD_CV_FR_2026.pdf
